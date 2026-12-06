@@ -1,0 +1,431 @@
+@media screen and (max-width: 1024px) {
+  /* Sections des espèces */
+  .apres,
+  .bloc-2,
+  .apres-3 {
+    gap: 25px;
+    padding: 35px 4%;
+  }
+
+  .texte-1,
+  .texte-2,
+  .texte-3 {
+    flex: 1 1 50%;
+  }
+
+  .imag {
+    width: 320px;
+  }
+
+  /* Galerie vidéo */
+  .gallerie-video {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+  }
+
+  /* Frise */
+  .frise {
+    width: 90%;
+  }
+
+  .accroche {
+    gap: 10vw;
+  }
+
+  /* Footer */
+  .footer-1 {
+    gap: 30px;
+  }
+}
+
+/* 2. TABLETTES
+   768px et moins */
+
+@media screen and (max-width: 768px) {
+  /* Header */
+  .header-1,
+  .header-2 {
+    padding-left: 3%;
+    padding-right: 3%;
+  }
+
+  .logo h1 {
+    font-size: 20px;
+  }
+
+  .list-1,
+  .list-2 {
+    gap: 12px;
+  }
+
+  .list-1 a,
+  .list-2 a {
+    font-size: 12px;
+  }
+
+  /* Bannière */
+  .banniere {
+    min-height: 380px;
+  }
+
+  /* Présentation générale */
+  .sous-hero {
+    padding: 35px 5%;
+    height: auto;
+  }
+
+  .sous-hero h2 {
+    font-size: 22px;
+  }
+
+  /* Sections des espèces */
+  .apres,
+  .bloc-2,
+  .apres-3 {
+    flex-direction: column;
+    padding: 35px 6%;
+    gap: 25px;
+  }
+
+  /* Inversion des sections alternées */
+  .bloc-2 {
+    flex-direction: column;
+  }
+
+  .texte-1,
+  .texte-2,
+  .texte-3 {
+    width: 100%;
+    flex: auto;
+  }
+
+  .texte-1 h2,
+  .texte-2 h2,
+  .texte-3 h2 {
+    font-size: 22px;
+  }
+
+  .texte-1 p,
+  .texte-2 p,
+  .texte-3 p {
+    font-size: 15px;
+  }
+
+  .img-1 {
+    width: 100%;
+    flex: auto;
+  }
+
+  .imag {
+    width: min(100%, 400px);
+    height: auto;
+    aspect-ratio: 1 / 1;
+  }
+
+  /* Frise chronologique */
+  .accroche {
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+
+  .frise {
+    width: 95%;
+  }
+
+  .photo img {
+    width: 75px;
+    height: 75px;
+  }
+
+  .cercle {
+    width: 50px;
+    height: 50px;
+    font-size: 13px;
+  }
+
+  .frise::before {
+    top: 50px;
+  }
+
+  /* Bannière de transition */
+  .ba {
+    min-height: 450px;
+  }
+
+  .text .s1,
+  .text .s2 {
+    font-size: 36px;
+  }
+
+  /* Vidéos */
+  .gallerie-video {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    padding: 0 4%;
+  }
+
+  /* Footer */
+  .footer-1 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .footer-2 {
+    gap: 15px;
+    text-align: center;
+  }
+}
+
+/* 3. SMARTPHONES
+   480px et moins */
+
+@media screen and (max-width: 480px) {
+  /* Header */
+  .header-1 {
+    min-height: 50px;
+    padding: 0 12px;
+  }
+
+  .logo h1 {
+    font-size: 17px;
+    margin: 0;
+  }
+
+  .list-1,
+  .list-2 {
+    gap: 10px;
+  }
+
+  .list-1 a,
+  .list-2 a {
+    font-size: 10px;
+  }
+
+  .header-2 {
+    top: 50px;
+    min-height: 42px;
+    padding: 0 12px;
+  }
+
+  main {
+    padding-top: 92px;
+  }
+
+  /* Texte supérieur */
+  .sur-hero p {
+    font-size: 11px;
+  }
+
+  /* Bannière */
+  .banniere {
+    min-height: 260px;
+  }
+
+  .bouton-g,
+  .bouton-d {
+    width: 38px;
+    height: 38px;
+    font-size: 12px;
+  }
+
+  /* Présentation */
+  .sous-hero {
+    padding: 30px 20px;
+  }
+
+  .sous-hero h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+  }
+
+  .sous-hero p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  /* Sections des espèces */
+  .apres,
+  .bloc-2,
+  .apres-3 {
+    padding: 30px 20px;
+    gap: 20px;
+  }
+
+  .texte-1,
+  .texte-2,
+  .texte-3 {
+    gap: 15px;
+  }
+
+  .texte-1 h2,
+  .texte-2 h2,
+  .texte-3 h2 {
+    font-size: 19px;
+  }
+
+  .texte-1 p,
+  .texte-2 p,
+  .texte-3 p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .texte-1 a,
+  .texte-2 a,
+  .texte-3 a {
+    padding: 9px 15px;
+    font-size: 13px;
+  }
+
+  .imag {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  /* Frise */
+  .accroche {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .arti {
+    font-size: 13px;
+  }
+
+  .frise {
+    width: 100%;
+    padding: 20px 8px 0;
+    margin-bottom: 50px;
+  }
+
+  .frise::before {
+    top: 45px;
+    height: 3px;
+  }
+
+  .etape {
+    gap: 12px;
+  }
+
+  .cercle {
+    width: 42px;
+    height: 42px;
+    font-size: 11px;
+  }
+
+  .photo img {
+    width: 55px;
+    height: 55px;
+  }
+
+  .mot {
+    font-size: 11px;
+  }
+
+  /* Bannière de transition */
+  .ba {
+    min-height: 300px;
+    margin-top: 30px;
+  }
+
+  .text {
+    bottom: 20px;
+    left: 5%;
+  }
+
+  .text .s1,
+  .text .s2 {
+    font-size: 25px;
+  }
+
+  /* Galerie vidéo */
+  .gallerie-video {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin: 30px 0;
+    padding: 0 15px;
+  }
+
+  /* Footer */
+  #footer {
+    padding: 30px 20px;
+  }
+
+  .footer-1 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px 15px;
+  }
+
+  .footer-1 p,
+  .footer-2 p {
+    font-size: 11px;
+    line-height: 21px;
+  }
+
+  .footer-2 {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+}
+
+/*4. PETITS SMARTPHONES
+   360px et moins */
+
+@media screen and (max-width: 360px) {
+  .logo h1 {
+    font-size: 15px;
+  }
+
+  .list-1,
+  .list-2 {
+    gap: 7px;
+  }
+
+  .list-1 a,
+  .list-2 a {
+    font-size: 9px;
+  }
+
+  .header-1,
+  .header-2 {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+
+  .banniere {
+    min-height: 220px;
+  }
+
+  .texte-1 h2,
+  .texte-2 h2,
+  .texte-3 h2 {
+    font-size: 17px;
+  }
+
+  .frise {
+    padding-left: 4px;
+    padding-right: 4px;
+  }
+
+  .cercle {
+    width: 36px;
+    height: 36px;
+    font-size: 10px;
+  }
+
+  .photo img {
+    width: 45px;
+    height: 45px;
+  }
+
+  .text .s1,
+  .text .s2 {
+    font-size: 21px;
+  }
+
+  .footer-1 {
+    grid-template-columns: 1fr 1fr;
+  }
+}

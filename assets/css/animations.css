@@ -1,0 +1,109 @@
+/* SUR HERO */
+
+.sur-hero {
+  padding: 5px 12px;
+}
+
+.sur-hero {
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.sur-hero p {
+  padding-left: 100%;
+  animation: defiler 15s linear infinite;
+}
+
+@keyframes defiler {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+/* pause au survol */
+.sur-hero:hover p {
+  animation-play-state: paused;
+}
+
+.sur-hero p {
+  font-size: 12px;
+  font-weight: 300;
+  text-align: center;
+}
+
+/* ACCESSIBILITE */
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #f77800;
+  outline-offset: 3px;
+}
+
+#btn-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background-color: #f77800;
+  color: #fff;
+  font-size: 22;
+  cursor: pointer;
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.3s,
+    visibility 0.3s;
+}
+
+#btn-top.visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.img-1 {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.image-anim-droite {
+  opacity: 0;
+  transform: translateX(150px);
+
+  transition:
+    opacity 1s ease,
+    transform 1s ease;
+}
+
+.image-anim-droite.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+#img-2,
+#img-4 {
+  display: flex;
+  justify-content: flex-start; /* Alignement à gauche */
+  align-items: center;
+}
+
+#image-anim-gauche {
+  opacity: 0;
+  transform: translateX(-150px); /* Départ à gauche */
+
+  transition:
+    opacity 1s ease,
+    transform 1s ease;
+}
+
+#image-anim-gauche.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
